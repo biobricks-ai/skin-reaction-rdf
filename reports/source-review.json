@@ -1,0 +1,18 @@
+{
+  "decision": "distinct-benchmark-code-built-artifact-publication-blocked",
+  "source_rows": 404,
+  "source_semantics": "TDC binary Skin Reaction benchmark derived from Alves et al. and an ICCVAM rLLNA evidence compilation",
+  "publication": "https://doi.org/10.1016/j.taap.2014.12.014",
+  "license_claim_in_local_brick": "CC BY 4.0",
+  "authoritative_license_status": "not specified by TDC; unknown on Hugging Face",
+  "overlap_with_skinsensdb": {
+    "skin_reaction_unique_structures": 404,
+    "skinsensdb_unique_structures": 939,
+    "shared_standard_inchikeys": 321,
+    "skin_reaction_only_standard_inchikeys": 83
+  },
+  "modeling_limit": "The source has only SMILES and binary label. It cannot support per-row dose, protocol variant, study citation, potency, or a claim that every row is one primary LLNA experiment.",
+  "n_hexane_present": true,
+  "n_hexane_label": 0,
+  "n_hexane_standard_identifiers": ["VLKZOEOYAKHREP-UHFFFAOYSA-N", "110-54-3", "PubChem:8058"]
+}

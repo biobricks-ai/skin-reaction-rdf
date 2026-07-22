@@ -1,0 +1,13 @@
+{
+  "status": "built-artifact-publication-blocked",
+  "local_build": "pass",
+  "tests": "3 passed",
+  "rdf_parse": "pass (full artifact; 5256 distinct triples)",
+  "coverage_thresholds": "pass (404/404 eligible rows; 100% record, standard identifier and semantic-field coverage)",
+  "ontology_policy": "pass (score 100 on full graph)",
+  "evidence_model": "pass (source-derived binary classifications; no invented per-row assay detail)",
+  "overlap": "321/404 structures overlap SkinSensDB; 83 are distinct",
+  "n_hexane": "pass (negative source label; InChIKey, CAS and PubChem links)",
+  "artifact_publication": "blocked",
+  "blocker": "TDC lists the individual dataset license as not specified and Hugging Face reports unknown. Confirm original ICCVAM/Alves data redistribution rights before publishing the RDF artifact."
+}
