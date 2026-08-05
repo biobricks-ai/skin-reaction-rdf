@@ -1,0 +1,51 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/skin-reaction-rdf",
+  "dcterms:title": "Skin Reaction (RDF) - TDC skin sensitization, RDF conversion",
+  "dcterms:description": "An RDF (Turtle / N-Triples) conversion of the skin sensitization dataset: ~404 compounds with binary skin-reaction labels, each keyed to a SMILES. This brick installs the upstream biobricks-ai/skin-reaction brick and re-serializes it as RDF. The skin-reaction brick loads the Therapeutics Data Commons (TDC) Skin Reaction dataset via the Hugging Face dataset scikit-fingerprints/TDC_skin_reaction.",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "dcterms:creator": "Therapeutics Data Commons (TDC); original Skin Sensitization data (Alves et al.)",
+  "dcterms:publisher": "Therapeutics Data Commons; redistributed via Hugging Face (scikit-fingerprints)",
+  "dcterms:identifier": "https://huggingface.co/datasets/scikit-fingerprints/TDC_skin_reaction",
+  "biobricks:licenseName": "CC BY 4.0 (per upstream builder assertion / TDC policy - unconfirmed on data card)",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "conditional",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "biobricks-ai/skin-reaction stages/01_download_build.py (docstring)",
+      "quote": "Source: scikit-fingerprints/TDC_skin_reaction (Hugging Face)  Original: Skin Sensitization Dataset from TDC  License: CC-BY-4.0",
+      "confidence": "medium"
+    },
+    {
+      "source": "https://huggingface.co/datasets/scikit-fingerprints/TDC_skin_reaction",
+      "quote": "The dataset listing shows the license status as 'unknown'. The page provides no explicit license text for the TDC Skin Reaction dataset itself.",
+      "confidence": "medium"
+    },
+    {
+      "source": ".bb/sources.jsonld (skin-reaction-rdf, pre-existing)",
+      "quote": "\"dcterms:license\": \"https://creativecommons.org/licenses/by/4.0/\", \"prov:wasDerivedFrom\": {\"@id\": \"https://github.com/biobricks-ai/skin-reaction\"}",
+      "confidence": "low"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-provenance annotation agent (Claude). This brick is a second-order derivation: skin-reaction-rdf re-serializes the biobricks-ai/skin-reaction brick, which loads the TDC Skin Reaction (skin sensitization) dataset from the Hugging Face dataset scikit-fingerprints/TDC_skin_reaction. The upstream skin-reaction download script and this brick's own .bb/sources.jsonld both assert CC BY 4.0, consistent with Therapeutics Data Commons' general policy of releasing datasets under CC BY 4.0. HOWEVER the Hugging Face data card itself shows license 'unknown', so CC BY 4.0 is not confirmed at the immediate redistribution point. Provisionally classed attribution / commercial conditional (attribution required). HUMAN REVIEW REQUIRED: confirm the TDC Skin Reaction license on tdcommons.ai and/or the original source (Alves et al. skin sensitization data); if it is not CC BY 4.0 this may need to drop to unknown/restricted.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://github.com/biobricks-ai/skin-reaction",
+      "dcterms:title": "biobricks-ai/skin-reaction (TDC Skin Reaction via Hugging Face scikit-fingerprints/TDC_skin_reaction)",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:downloadURL": "https://huggingface.co/datasets/scikit-fingerprints/TDC_skin_reaction",
+      "dcterms:publisher": "Therapeutics Data Commons (TDC)"
+    }
+  ],
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks licensing-provenance annotation agent (Claude, slice items[1452:1458])",
+    "prov:endedAtTime": {
+      "@type": "xsd:dateTime",
+      "@value": "2026-08-05T00:00:00Z"
+    }
+  }
+}
